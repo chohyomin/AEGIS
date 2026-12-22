@@ -1,0 +1,56 @@
+﻿# Unity generated files
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Tt]est[Rr]esults/
+
+# IDE and generated solutions
+/.vs/
+/.idea/
+/.vscode/
+.vsconfig
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Build output and archives
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+*.dll
+*.zip
+*.7z
+*.tar
+*.gz
+*.log
+
+# Local test, credentials and runtime evidence
+security-events.jsonl
+TestResults.xml
+*.key
+*.pem
+*.pfx
+*.p12
+.env
+.env.*
+.DS_Store
+Thumbs.db

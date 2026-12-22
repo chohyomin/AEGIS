@@ -1,0 +1,5 @@
+﻿{
+    "name": "Phase3.PlayModeTests",
+    "references": ["UnityEngine.UI"],
+    "optionalUnityReferences": ["TestAssemblies"]
+}
